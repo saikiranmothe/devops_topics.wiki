@@ -76,16 +76,65 @@ Open-source system for automating deployment, scaling, and management of contain
 * Route controller
 * Service controller
 
+## Pods
+* the smallest deployable object in the Kubernetes object model.
+* A Pod is the basic execution unit of a Kubernetes application
+* A Pod represents processes running on your Cluster .
+* A Pod encapsulates an application’s container (or, in some cases, multiple containers), storage resources, a unique network IP
+* A Pod represents a unit of deployment: a single instance of an application in Kubernetes
+* A Pod is a single container or a small number of containers that are tightly coupled and that share resources.
+* The “one-container-per-Pod” model is the most common Kubernetes use case
+* **Scale** your application **horizontally** (e.g., run multiple instances), you should **use multiple Pods**, one for each instance.
+* In Kubernetes, this is generally referred to as **replication**.
+* **Replicated Pods** are usually created and managed as a group by an abstraction called a **Controller**.
+* **Networking**
+    * Each Pod is assigned a unique IP address.
+    * Every container in a Pod shares the network namespace, including the IP address and network ports
+* **Pod** The Pod remains on that Node until the process is terminated, the pod object is deleted, the Pod is evicted for lack of resources, or the Node fails.
+* ** pods ** are managed using **controller** 
+ [https://kubernetes.io/docs/concepts/workloads/pods/pod-overview/#pods-and-controllers](pods and controller)
+* 
 
 
-# References
-* https://minikube.sigs.k8s.io/
-* https://github.com/kubernetes/examples
 
 ## Containers 
 [https://kubernetes.io/docs/concepts/containers/images/](Images)
 * Images - You create your Docker image and push it to a registry before referring to it in a Kubernetes pod.
-  
+ 
+## ReplicaSet
+[https://kubernetes.io/docs/concepts/workloads/controllers/replicaset/](Replica)
+   * ``` kubectl apply -f https://kubernetes.io/examples/controllers/frontend.yaml ```
+   * current ReplicaSets deployed  ``` kubectl get rs ```
+   * ``` kubectl describe rs/frontend ```
+   * ``` kubectl get Pods ```
+   * ``` kubectl apply -f https://kubernetes.io/examples/pods/pod-rs.yaml ```
+
+## Replication Controller 
+* manages pod health 
+* [https://kubernetes.io/docs/concepts/workloads/controllers/replicationcontroller/](Replication Controller)
+
+## [https://kubernetes.io/docs/concepts/workloads/controllers/deployment/](Deployment)
+
+## StatefulSets 
+  * [https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/#deployment-and-scaling-guarantees](StatefulSet )
+ * Deployment with statefulSets 
+   [https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/#deployment-and-scaling-guarantees](Disadvantages with StatefulSet - Not recommended to use.)
+
+
+## [https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/](DaemonSet)
+
+## [Storage](https://kubernetes.io/docs/concepts/storage/volumes/)
+
+## Monitering:
+* [# References * https://minikube.sigs.k8s.io/ * https://github.com/kubernetes/examples](Prometheus)
+
+# References
+
+* https://minikube.sigs.k8s.io/
+* https://github.com/kubernetes/examples
+* [Terminology](https://kubernetes.io/docs/concepts/services-networking/ingress/#terminology)
+
+
 
 
 
