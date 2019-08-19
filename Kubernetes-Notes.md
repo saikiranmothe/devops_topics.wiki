@@ -1,6 +1,8 @@
 # Kubernetes(K8s) 
 Open-source system for automating deployment, scaling, and management of containerized applications
 
+[AWS EKS](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)
+
 ## Features
 *  Run Anywhere - on-premises, hybrid, or public cloud infrastructure
 *  Never Outgrow
