@@ -135,6 +135,7 @@ Open-source system for automating deployment, scaling, and management of contain
 * https://minikube.sigs.k8s.io/
 * https://github.com/kubernetes/examples
 * [Terminology](https://kubernetes.io/docs/concepts/services-networking/ingress/#terminology)
+[Kubernetes deployment](https://medium.com/@dwdraju/how-deployment-service-ingress-are-related-in-their-manifest-a2e553cf0ffb)
 
 
 
