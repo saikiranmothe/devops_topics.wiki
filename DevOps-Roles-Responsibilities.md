@@ -7,14 +7,26 @@
 * Improved Collaboration
 * Security 
 
-### DevOps Practices
+### DevOps Practices(Responsibilities)
 * Maintaining Source code management using version control systems
 * Continuous Integration
 * Continuous Delivery
 * Infrastructure as a code
 * Microservices
 * Monitering and Logging
-* Collaboration and communication  
+* Collaboration and communication 
+* Supporting releases
+* documenting necessary processes
+* managing security practices 
+* managing database administration tasks(DB backup, replica data sync)
+* User/Identity Management (AWS IAM - using access to dev, managers, QAs (read, write, read-write access to resources) 
+* Update DevOps processes as necessary. 
+* Root-cause analysis of problem - Document root cause of problem/solution. 
+* Follow Agile process(Scrum)
+* Escalate infrastructure issues in standup meetings.
+* Manage Firewall rules
+* Audit servers/infrastructure resources according to PCI compliance.
+
 
 ### GIT - Distributed version control system 
   * git add  - Add files to version control
@@ -27,6 +39,8 @@
   * git tag 
     * creates **release** tag 
   * git clone repository_url - download remote repository
+
+
 
 ### Maintaining Source code management (SCM) - GITHUB / GITLAB / BITBUCKET 
    * Create **repository** 
