@@ -6,6 +6,8 @@
     * ```terraform apply template```
     * ``` terraform console ``` 
   * [**Terraform Registry** ](https://registry.terraform.io/browse)
+  * [Terraform AWS modules](https://github.com/terraform-aws-modules)
+  * [Terraform Goolge Cloud Modules](https://github.com/terraform-google-modules)
   * COMBINE MULTIPLE PROVIDERS CONSISTENTLY
   * [Terraform Commands](https://www.terraform.io/docs/commands/index.html)
   * [Book](https://terraformbook.com/TheTerraformBook_sample.pdf)
