@@ -8,6 +8,7 @@
 * **Cloud Formation** (AWS Service to create AWS resources automatically using Cloud formation 
    * JSON TEMPLATES to create AWS resources (ec2 servers, s3 bucket, ELB, VPC ...)
    * **only** works with **AWS**
+   * [Sample CF Templates](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/sample-templates-services-us-west-2.html)
 
 * **Chef**
   * Written in **Ruby** programming language
@@ -16,5 +17,14 @@
 
 * **Puppet** 
 
-
+### Infrastructure Automation Tools and comparision
 ![Infrastructure Automation Tools](https://camo.githubusercontent.com/2b20b8ec2177d42f20015fae53671e56d3d6ac87/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f323030302f312a62564339374c47724f59345235453457777a4d4c7a772e706e67)
+
+### Chef architecture
+![Chef Arch](https://cdn.intellipaat.com/blog/wp-content/uploads/2018/11/How-Chef-Works.png)
+
+### Update **Terraform** Scripts using CI/CD 
+![Terraform Scripts using CI/CD](https://dzone.com/storage/temp/10940867-8-ci-cd-using-hashicorp-terraform-and-jenkins.png)
+
+### AWS Cloud Formation Workflow
+![CFT workflow](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/images/update-stack-diagram.png)
