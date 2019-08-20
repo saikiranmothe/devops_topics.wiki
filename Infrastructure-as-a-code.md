@@ -5,6 +5,7 @@
   * Using terraform [CLI](https://www.terraform.io/docs/commands/index.html), we can apply terraform templates.
     * ```terraform apply template```
     * ``` terraform console ``` 
+  * [**Terraform Registry** ](https://registry.terraform.io/browse)
   * COMBINE MULTIPLE PROVIDERS CONSISTENTLY
   * [Terraform Commands](https://www.terraform.io/docs/commands/index.html)
   * [Book](https://terraformbook.com/TheTerraformBook_sample.pdf)
