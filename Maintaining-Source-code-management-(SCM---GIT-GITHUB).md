@@ -1,4 +1,4 @@
-**GIT - Distributed version control system **
+### GIT - Distributed version control system 
   * git add 
   * git commit
   * git push 
@@ -7,13 +7,13 @@
     * git branch branchname - create branch
     * git branch -D branchname - Delete branch
   * git tag 
-    * creates release tag 
+    * creates **release** tag 
   * git clone repository_url - download remote repository
 
-** Source code mangement (SCM) - GITHUB / GITLAB / BITBUCKET 
-   * Create repository 
-   * Manage users/ giving access to developers to repository 
-   * Maintain branching strategies 
+### Source code mangement (SCM) - GITHUB / GITLAB / BITBUCKET 
+   * Create **repository** 
+   * Manage users/ giving **access** to developers to repository 
+   * Maintain **branching strategies **
       * only create branches with specific naming conventions  
    * Enforcing **Pull request** standerd ( Minimum two approvers required before merging a branch to master) 
 
