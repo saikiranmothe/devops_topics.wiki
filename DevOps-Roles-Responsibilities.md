@@ -12,6 +12,7 @@
 * Continuous Integration
 * Continuous Delivery
 * Infrastructure as a code
+* Site reliability ( make sure application working reliable/stable)
 * Microservices
 * Monitering and Logging
 * Collaboration and communication 
