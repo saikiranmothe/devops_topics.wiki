@@ -2,6 +2,9 @@
 
 * **Terraform** 
   * Written using HCL(Harshicorp Language same like YAML) 
+  * Using terraform [CLI](https://www.terraform.io/docs/commands/index.html), we can apply terraform templates.
+    * ```terraform apply template```
+    * ``` terraform console ``` 
   * COMBINE MULTIPLE PROVIDERS CONSISTENTLY
   * [Terraform Commands](https://www.terraform.io/docs/commands/index.html)
   * [Book](https://terraformbook.com/TheTerraformBook_sample.pdf)
