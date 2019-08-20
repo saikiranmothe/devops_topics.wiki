@@ -4,6 +4,8 @@
   * Written using HCL(Harshicorp Language same like YAML) 
   * COMBINE MULTIPLE PROVIDERS CONSISTENTLY
   [Terraform Commands](https://www.terraform.io/docs/commands/index.html)
+  [Book](https://terraformbook.com/TheTerraformBook_sample.pdf)
+  [Terraform Cheatsheet](http://thedevopsblog.co.uk/terraform-cli-cheat-sheet)
 
 * **Cloud Formation** (AWS Service to create AWS resources automatically using Cloud formation 
    * JSON TEMPLATES to create AWS resources (ec2 servers, s3 bucket, ELB, VPC ...)
@@ -25,6 +27,7 @@
 
 ### Update **Terraform** Scripts using CI/CD 
 ![Terraform Scripts using CI/CD](https://dzone.com/storage/temp/10940867-8-ci-cd-using-hashicorp-terraform-and-jenkins.png)
+![Cheat sheet](https://github.com/scraly/terraform-cheat-sheet/blob/master/terraform-cheat-sheet.pdf)
 
 ### AWS Cloud Formation Workflow
 ![CFT workflow](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/images/update-stack-diagram.png)
