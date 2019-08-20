@@ -1,0 +1,19 @@
+
+* **Terraform** 
+  * Written using HCL(Harshicorp Language same like YAML) 
+  * COMBINE MULTIPLE PROVIDERS CONSISTENTLY
+  [Terraform Commands](https://www.terraform.io/docs/commands/index.html)
+
+* **Cloud Formation** (AWS Service to create AWS resources automatically using Cloud formation 
+   * JSON TEMPLATES to create AWS resources (ec2 servers, s3 bucket, ELB, VPC ...)
+   * **only** works with **AWS**
+
+* **Chef**
+  * Written in **Ruby** programming language
+  * Cookbooks ( collection of **recipes** )
+  * **Recipe** contains code to create resources ( EC2 server, s3 bucket, RDS instance) 
+
+* **Puppet** 
+
+
+![Infrastructure Automation Tools](https://camo.githubusercontent.com/2b20b8ec2177d42f20015fae53671e56d3d6ac87/68747470733a2f2f63646e2d696d616765732d312e6d656469756d2e636f6d2f6d61782f323030302f312a62564339374c47724f59345235453457777a4d4c7a772e706e67)
