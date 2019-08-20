@@ -27,7 +27,6 @@
 
 ### Update **Terraform** Scripts using CI/CD 
 ![Terraform Scripts using CI/CD](https://dzone.com/storage/temp/10940867-8-ci-cd-using-hashicorp-terraform-and-jenkins.png)
-([https://github.com/scraly/terraform-cheat-sheet/blob/master/terraform-cheat-sheet.pdf](Cheat sheet))
 
 ### AWS Cloud Formation Workflow
 ![CFT workflow](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/images/update-stack-diagram.png)
