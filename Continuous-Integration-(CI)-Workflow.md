@@ -1,12 +1,12 @@
 # Continuous Integration - Build - test - deploy 
 
- *  **Primary moto/need of CI is to deploy working/bug free code.**
+ * ** Primary moto/need of CI is to deploy working/bug free code. **
 
- * **Build the code **
+ * ** Build the code **
    * Install code dependencies
- * **code analysis ( check indentation/lint errors - Linting) **
- * **Run test cases, Generate test reports **
- * **Deploy code **
+ * ** code analysis ( check indentation/lint errors - Linting) **
+ * ** Run test cases, Generate test reports **
+ * ** Deploy code **
 
 * Maintain a code repository.
 * Automate the build.
