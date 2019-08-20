@@ -1,4 +1,4 @@
-Welcome to the devops_topics wiki!
+Welcome to the DevOps Notes!
 
 * [DevOps roles and responsibilities](https://github.com/saikiranmothe/devops_topics/wiki/DevOps-Roles-Responsibilities)
 
