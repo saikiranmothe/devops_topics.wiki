@@ -28,7 +28,7 @@
     * creates **release** tag 
   * git clone repository_url - download remote repository
 
-### Source code management (SCM) - GITHUB / GITLAB / BITBUCKET 
+### Maintaining Source code management (SCM) - GITHUB / GITLAB / BITBUCKET 
    * Create **repository** 
    * Manage users/ giving **access** to developers to repository 
    * Maintain **branching strategies **
