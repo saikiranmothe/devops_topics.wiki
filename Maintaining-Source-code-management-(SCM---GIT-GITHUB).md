@@ -15,6 +15,6 @@
    * Manage users/ giving **access** to developers to repository 
    * Maintain **branching strategies **
       * only create branches with specific naming conventions  
-   * Enforcing **Pull request** standerd ( Minimum two approvers required before merging a branch to master) 
+   * Enforcing **Pull request** standard ( Minimum two approvers required before merging a branch to master) 
 
 
