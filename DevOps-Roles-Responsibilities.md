@@ -5,12 +5,42 @@
 * Rapid Delivery 
 * Scale 
 * Improved Collaboration
-* Security 
+* Security
+* deploy software more frequently
+* Happier teams 
+* Better products
+* Lower costs 
+* Higher quality 
+* Faster time to market 
+* Low risk releases 
+* Build quality code/product
+* Work in small batches
+* Computers perform repetitive tasks, people solve problems
+* Relentlessly pursue continuous improvement
+* Everyone is responsible
 
 ### DevOps Practices(Responsibilities)
 * Maintaining Source code management using version control systems
-* Continuous Integration
+* Continuous Integration - **Build - test - deploy** 
+   * Primary moto/need of CI is to deploy working/bug free code
+   * deploy software more frequently
+   * Happier teams 
+   * Better products
+   * Lower costs 
+   * Higher quality 
+   * Faster time to market 
+   * Low risk releases 
 * Continuous Delivery
+    * Continuous Delivery is the ability to get changes of all types—including new **features**, **configuration changes**, bug fixes and experiments—into production, or into the hands of users, safely and quickly in a sustainable way.
+
+  ###  **Principles**
+  **There are five principles at the heart of continuous delivery:**
+   * Build quality in
+   * Work in small batches
+   * Computers perform repetitive tasks, people solve problems
+   * Relentlessly pursue continuous improvement
+   * Everyone is responsible
+
 * Infrastructure as a code
 * Site reliability ( make sure application working reliable/stable)
 * Microservices
