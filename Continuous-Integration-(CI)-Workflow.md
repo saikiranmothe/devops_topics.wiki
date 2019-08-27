@@ -8,6 +8,14 @@
  * Higher quality 
  * Faster time to market 
  * Low risk releases 
+ * Maintain a code repository.
+ * Automate the build.
+ * Make the build self-testing.
+ * Everyone commits to the baseline every day.
+ * Every commit (to baseline) should be built.
+ * Keep the build fast.
+ * Test in a clone of the production environment.
+ * Make it easy to get the latest deliverables.
 
 ## STEPS
  * Build the code
@@ -15,6 +23,8 @@
  * code analysis ( check indentation/lint errors - **Linting**) 
  * Run test cases, Generate test reports 
  * Deploy code
+
+## primary principles/duties of CI 
 
 # Continuous Delivery 
   * Continuous Delivery is the ability to get changes of all types—including new **features**, **configuration changes**, bug fixes and experiments—into production, or into the hands of users, safely and quickly in a sustainable way.
@@ -38,14 +48,7 @@
 ![Kubernetes CI CD workflow](https://cdn.thenewstack.io/media/2018/07/d00605db-c1cdpiplin.png)
 
 
-* Maintain a code repository.
-* Automate the build.
-* Make the build self-testing.
-* Everyone commits to the baseline every day.
-* Every commit (to baseline) should be built.
-* Keep the build fast.
-* Test in a clone of the production environment.
-* Make it easy to get the latest deliverables. 
+ 
 
 
 
