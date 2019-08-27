@@ -21,6 +21,7 @@
    * [Sample CF Templates](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/sample-templates-services-us-west-2.html)
 
 * **Chef**
+  * [https://www.slideshare.net/AmazonWebServices/chef-cookbook-workflow](https://www.slideshare.net/AmazonWebServices/chef-cookbook-workflow)
   * Written in **Ruby** programming language
   * Cookbooks ( collection of **recipes** )
   * **Recipe** contains code to create resources ( EC2 server, s3 bucket, RDS instance) 
