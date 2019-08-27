@@ -10,7 +10,6 @@
 
 # Deployment to VM(EC2 instances) 
 graph TD
-{{#mermaid:sequenceDiagram
  participant Alice
  participant Bob
   Alice->>John: Hello John, how are you?
@@ -21,7 +20,7 @@ graph TD
    John-->>Alice: Great!
    John->>Bob: How about you?
    Bob-->>John: Jolly good!
-}}
+
 
 
 ![Continuous integration tools ](https://jrebel.com/wp-content/uploads/2013/08/investigate-these-tools.jpg)
