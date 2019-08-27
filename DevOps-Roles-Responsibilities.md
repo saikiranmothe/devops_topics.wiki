@@ -20,6 +20,14 @@
 * Everyone is responsible
 
 ### DevOps Practices(Responsibilities)
+* Maintain a code repository.
+* Automate the build.
+* Make the build self-testing.
+* Everyone commits to the baseline(master branch) every day.
+* Every commit (to baseline) should be built.
+* Keep the build fast.
+* Test in a clone of the production environment.
+* Make it easy to get the latest deliverables.
 * Maintaining Source code management using version control systems
 * Continuous Integration - **Build - test - deploy** 
    * Primary moto/need of CI is to deploy working/bug free code
@@ -30,7 +38,7 @@
    * Higher quality 
    * Faster time to market 
    * Low risk releases 
-* Continuous Delivery
+* **Continuous Delivery**
     * Continuous Delivery is the ability to get changes of all types—including new **features**, **configuration changes**, bug fixes and experiments—into production, or into the hands of users, safely and quickly in a sustainable way.
 
   ###  **Principles**
