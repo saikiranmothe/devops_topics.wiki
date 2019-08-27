@@ -1,4 +1,4 @@
-#  Write, Plan, and Create Infrastructure as Code
+#  Write, Plan, Test and Create Infrastructure as Code
 
 * **Terraform** 
   * Written using HCL(Harshicorp Language same like YAML) 
