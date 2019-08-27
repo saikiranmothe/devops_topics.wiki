@@ -12,6 +12,8 @@
   * [Terraform Commands](https://www.terraform.io/docs/commands/index.html)
   * [Book](https://terraformbook.com/TheTerraformBook_sample.pdf)
   * [Terraform Cheatsheet](http://thedevopsblog.co.uk/terraform-cli-cheat-sheet)
+  *  ### Update **Terraform** Scripts using CI/CD 
+![Terraform Scripts using CI/CD](https://dzone.com/storage/temp/10940867-8-ci-cd-using-hashicorp-terraform-and-jenkins.png)
 
 * **Cloud Formation** (AWS Service to create AWS resources automatically using Cloud formation 
    * JSON TEMPLATES to create AWS resources (ec2 servers, s3 bucket, ELB, VPC ...)
@@ -30,9 +32,10 @@
 
 ### Chef architecture
 ![Chef Arch](https://cdn.intellipaat.com/blog/wp-content/uploads/2018/11/How-Chef-Works.png)
+![CHEF WORKFLOw](http://www.nycnetworkers.com/wp-content/uploads/2015/11/chefoverview.png)
+[CHEF PPT](https://www.slideshare.net/AmazonWebServices/chef-cookbook-workflow)
 
-### Update **Terraform** Scripts using CI/CD 
-![Terraform Scripts using CI/CD](https://dzone.com/storage/temp/10940867-8-ci-cd-using-hashicorp-terraform-and-jenkins.png)
+
 
 ### AWS Cloud Formation Workflow
 ![CFT workflow](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/images/update-stack-diagram.png)
